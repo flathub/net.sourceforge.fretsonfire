@@ -7,7 +7,9 @@ finish-args:
   - --socket=x11
   - --share=ipc
   - --socket=pulseaudio
-  - --device=all
+  - --device=dri
+  - --device=input
+  - --device-if=all:!has-input-device
   - --persist=.fretsonfire
 cleanup:
   - /lib/cmake
